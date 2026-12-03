@@ -134,7 +134,7 @@ Proyectos de la especialización de frontend de ORT.
 Si tenés una propuesta de trabajo, una pasantía o un proyecto en mente, escribime.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/augusto-amadeo-traverso-75b54530a/" target="_blank">
+  <a href="https://www.linkedin.com/in/augusto-traverso-75b54530a/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:augustraver@gmail.com">
@@ -172,7 +172,7 @@ I'm **Augusto**, a Computer Science student at **ORT Argentina** and a full stac
 
 **Stack:** JavaScript · TypeScript · C# · Python · React · Next.js · React Native · Node.js · Supabase · PostgreSQL · MySQL · SQL Server · Docker · Git · Postman · Figma
 
-📫 [LinkedIn](https://www.linkedin.com/in/augusto-amadeo-traverso-75b54530a/) · [augustraver@gmail.com](mailto:augustraver@gmail.com)
+📫 [LinkedIn](https://www.linkedin.com/in/augusto-traverso-75b54530a/) · [augustraver@gmail.com](mailto:augustraver@gmail.com)
 
 </details>
 
